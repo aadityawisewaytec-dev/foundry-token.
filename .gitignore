@@ -2,3 +2,7 @@
 cache/
 out/
 broadcast/
+.env
+cache/
+out/
+broadcast/
